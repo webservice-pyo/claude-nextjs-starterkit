@@ -1,7 +1,19 @@
-import type { NextConfig } from "next";
+import type { NextConfig } from "next"
 
 const nextConfig: NextConfig = {
-  /* config options here */
-};
+  // 이미지 최적화
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "*.vercel.app",
+      },
+      {
+        protocol: "https",
+        hostname: "*.githubusercontent.com",
+      },
+    ],
+  },
+}
 
-export default nextConfig;
+export default nextConfig
