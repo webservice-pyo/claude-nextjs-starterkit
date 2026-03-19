@@ -35,7 +35,7 @@ export default function LoginPage() {
     <div className="min-h-screen flex flex-col">
       {/* 헤더 */}
       <header className="border-b border-border/40 bg-background/95 backdrop-blur">
-        <div className="container h-14 flex items-center justify-between">
+        <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between">
           <Link href="/" className="flex items-center space-x-2">
             <Logo />
           </Link>

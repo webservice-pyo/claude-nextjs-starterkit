@@ -14,7 +14,7 @@ export default function Home() {
       <main className="flex-1">
         {/* 히어로 섹션 */}
         <section className="w-full py-12 md:py-24 lg:py-32 bg-gradient-to-b from-background to-muted">
-          <div className="container px-4 md:px-6">
+          <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex flex-col items-center justify-center space-y-4 text-center">
               <Badge>Next.js 15 + React 19</Badge>
               <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold tracking-tighter">
@@ -43,7 +43,7 @@ export default function Home() {
 
         {/* 기능 섹션 */}
         <section className="w-full py-12 md:py-24">
-          <div className="container px-4 md:px-6">
+          <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="text-2xl md:text-4xl font-bold text-center mb-12">주요 기능</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {features.map((feature) => (
@@ -65,7 +65,7 @@ export default function Home() {
 
         {/* CTA 섹션 */}
         <section className="w-full py-12 md:py-24 bg-muted">
-          <div className="container px-4 md:px-6 flex flex-col items-center justify-center space-y-4 text-center">
+          <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-center space-y-4 text-center">
             <h2 className="text-2xl md:text-4xl font-bold">지금 바로 시작하세요</h2>
             <p className="max-w-xl text-muted-foreground">
               이 스타터킷을 클론하여 프로덕션급 애플리케이션 개발을 시작하세요.
